@@ -9,7 +9,87 @@ h1,h2,h3 {color:#f5d787!important;}
 .stButton button, .stFormSubmitButton button {background:#d4af37!important;color:black!important;font-weight:bold!important;width:100%;}
 .stButton button p,.stFormSubmitButton button p {color:black!important;}
 </style>''', unsafe_allow_html=True)
-st.markdown('''<div style="text-align:center;border:1px solid #d4af37;padding:5px 10px;max-width:460px;margin:0 auto;line-height:1.2;font-size:14px;border-radius:9px;color:#f5d787"><b>K.T.H.M. COLLEGE</b><br>DEPARTMENT OF MATHEMATICS<br>NATIONAL MATHEMATICS DAY · 22 December 2026</div>''',unsafe_allow_html=True)
+st.markdown("""
+<style>
+.royal-header {
+    text-align: center;
+    border: 2px solid #d4af37;
+    border-radius: 15px;
+    padding: 14px !important;
+    background: #08182f;
+}
+.royal-header .credit-label {
+    color: #e9d7a3;
+    font-size: 14px;
+    margin-top: 8px;
+}
+.royal-header .credit-name {
+    color: #ffffff;
+    font-size: clamp(15px, 3.5vw, 19px);
+    font-weight: 700;
+    line-height: 1.35;
+}
+.royal-header .event-banner {
+    background: transparent;
+    color: #f5d787;
+    border-radius: 0;
+    padding: 0;
+    margin-top: 10px;
+}
+.event-banner .event-title {
+    font-size: clamp(20px, 5vw, 29px);
+    font-weight: 900;
+    color: #f5d787;
+    line-height: 1.2;
+}
+.event-banner .event-date {
+    font-size: 15px;
+    font-weight: 800;
+    margin-top: 4px;
+}
+.project-heading {
+    text-align: center;
+    margin: 14px 0 0;
+}
+.royal-header h1,
+.royal-header h2,
+.royal-header h3,
+.royal-header p {
+    margin: 0 !important;
+    padding: 3px !important;
+    line-height: 1.2 !important;
+}
+
+.royal-header hr {
+    margin: 5px 0 !important;
+}
+
+.royal-header h1 {
+    font-size: 24px !important;
+}
+
+.royal-header h2 {
+    font-size: 22px !important;
+}
+
+.royal-header h3 {
+    font-size: 16px !important;
+}
+</style>
+<div class="royal-header">
+    <h1>K.T.H.M. COLLEGE</h1>
+    <h3>DEPARTMENT OF MATHEMATICS</h3>
+    <hr style="border-color:#d4af37;">
+    <div class="credit-label">Under the Guidance of</div>
+    <div class="credit-name">Prof. Dr. Anjali K. Shinde</div>
+    <div class="credit-label">Designed by</div>
+    <div class="credit-name">Atharv P. Shelke &amp; Nikhil S. Kamble</div>
+    <div class="event-banner">
+        <div class="event-title">NATIONAL MATHEMATICS DAY</div>
+        <div class="event-date">22 DECEMBER 2026</div>
+    </div>
+</div>
+""", unsafe_allow_html=True)
 st.title("Kaprekar's Constant")
 mode=st.radio('Choose a mode',['4 digits — 6174','3 digits — 495','Challenge — 7 steps'])
 k=3 if mode.startswith('3') else 4

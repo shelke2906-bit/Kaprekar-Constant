@@ -83,7 +83,7 @@ st.markdown("""
     <div class="credit-label">Under the Guidance of</div>
     <div class="credit-name">Prof. Dr. Anjali K. Shinde</div>
     <div class="credit-label">Designed by</div>
-    <div class="credit-name">Atharv P. Shelke &amp; Nikhil S. Kamble</div>
+    <div class="credit-name">Atharv P. Shelke &amp; Kavita Mandape</div>
     <div class="event-banner">
         <div class="event-title">NATIONAL MATHEMATICS DAY</div>
         <div class="event-date">22 DECEMBER 2026</div>
